@@ -1,2 +1,4 @@
-SMARSLab
-[Installation](Installation)
+Navigation
+= [Home](/)
+- [Installation](Installation)
+- [Setup](Setup)

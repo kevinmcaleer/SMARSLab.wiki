@@ -1,1 +1,1 @@
-SMARSLab <www.smarsfan.com>
+SMARSLab [www.smarsfan.com](SMARSFan)

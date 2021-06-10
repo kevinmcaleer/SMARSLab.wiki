@@ -1,7 +1,7 @@
 Welcome to the SMARSLab wiki!
 
-# Installation
-How to [Install SMARSLab](Installation)
+Here are some links to get you started quickly.
 
-# Setup Your Quad SMARS
-How to setup the limbs for use with SMARSLab
+- About [SMARSLab](About), what it can do
+- How to [Install SMARSLab](Installation)
+- How to setup the limbs for use with SMARSLab

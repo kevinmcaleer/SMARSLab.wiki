@@ -1,4 +1,4 @@
 Navigation
-= [Home](/)
+- [Home](/)
 - [Installation](Installation)
 - [Setup](Setup)

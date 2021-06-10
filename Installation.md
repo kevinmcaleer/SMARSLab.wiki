@@ -9,6 +9,7 @@
 1. Install the pre-requisites: `pip install -r requirements.txt`
 1. Load SMARSLab: `python smarslab.py`
 1. Open a web browser at: either `http://localhost:5000` or `http://raspberrypi-IP-ADDRESS:5000`
-1. You will need to install the following python libraries for this to work: `sudo apt-get install python-smbus`
-1. `sudo apt-get install i2c-tools`
+1. You will need to install the following python libraries for this to work: 
+  - `sudo apt-get install python-smbus`
+  - `sudo apt-get install i2c-tools`
 1. Make sure I2C is enabled in the interfaces from the Raspberry Pi Configuration.
